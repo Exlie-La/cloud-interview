@@ -1,0 +1,12 @@
+# Python 编译缓存
+__pycache__/
+*.pyc
+
+# 本地配置与日志
+.env
+logs/
+*.log
+
+# 编辑器
+.idea/
+.vscode/
