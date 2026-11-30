@@ -1,0 +1,234 @@
+{
+ "items": [
+  {
+   "id": "n20261119-01",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 08:45",
+   "title": "Anthropic 以每股 83 美元完成 IPO，估值约 1.5 万亿美元",
+   "summary": "Anthropic 通过 IPO 募资约 813 亿美元，发行价高于指导区间，计划以代码 ANT 登陆纳斯达克；计入 260 亿美元私募配售，整体融资约 1073 亿美元，超过 SpaceX 的 IPO 纪录。",
+   "source": "新浪科技 / 财联社",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-11-19/doc-inizfqef0476820.shtml",
+   "category": "产业融资"
+  },
+  {
+   "id": "n20261119-02",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 08:01",
+   "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol，面向专业任务和日常办公",
+   "summary": "Astra 定位高难度专业任务，Sol 定位高效通用场景；两款模型均强调更少输出 token、更低 API 成本，并改善文档、表格、演示文稿、编程和计算机操作能力。",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4075920892581000",
+   "category": "模型发布"
+  },
+  {
+   "id": "n20261119-03",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 08:09",
+   "title": "谷歌发布 Gemini 4 Neon：速度提升、成本下探",
+   "summary": "Gemini 4 Neon 定位在旗舰 Carbon 与高频 Hydrogen 之间，主打复杂编程、分析推理和企业工作流；官方称速度为 Carbon 的 3 倍，成本约为其 60%，支持 100 万 token 上下文。",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4075845199402119",
+   "category": "模型发布"
+  },
+  {
+   "id": "n20261119-04",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 08:01",
+   "title": "英伟达 RTX Spark 迷你 AI 工作站上市，可本地运行 1200 亿参数模型",
+   "summary": "华硕、戴尔、微星已推出相关产品；设备搭载 20 核 Grace CPU、Blackwell 架构 RTX GPU 与最高 128GB 统一内存，AI 算力最高 1 Petaflop，目标是减少本地推理对云端 API 的依赖。",
+   "source": "36氪 / 财联社",
+   "url": "https://36kr.com/p/4075920892581000",
+   "category": "硬件算力"
+  },
+  {
+   "id": "n20261119-05",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 16:32",
+   "title": "DeepSeek 第二轮千亿融资落地，腾讯、中国移动、宁德时代等入局",
+   "summary": "杭州深度求索完成工商变更，注册资本增至约 1991.87 万元；新一轮外部股东囊括腾讯、中国移动、中国电信、宁德时代、小红书、vivo 等产业方及多家投资机构。",
+   "source": "环球网",
+   "url": "http://m.toutiao.com/group/7709797660726788650/",
+   "category": "产业融资"
+  },
+  {
+   "id": "n20261119-06",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 09:19",
+   "title": "谷歌提出 SIM：让 AI 记住“为什么改代码”，跨模型持续自我改进",
+   "summary": "研究团队把代码修改的原因、预期效果和实际结果组织成可持续更新的记忆，使 AI 能继承过去的改进经验；在 10 组编程对照实验中，引入 SIM 的方案有 9 组表现更好。",
+   "source": "36氪 / 智东西",
+   "url": "https://36kr.com/p/4075986526737287",
+   "category": "研究论文"
+  },
+  {
+   "id": "n20261119-07",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 07:01",
+   "title": "通用机器人公司 Genesis 完成 5 亿美元 A 轮，估值 35 亿美元",
+   "summary": "本轮由 Premji Invest、Khosla Ventures、Eclipse 联合领投，英伟达、AMD、Zoom、三星等战略投资方参投；公司已生产约 30 至 40 台轮式机器人 Eno，计划 2027 年启动量产。",
+   "source": "每日经济新闻",
+   "url": "http://m.toutiao.com/group/7709650514958352939/",
+   "category": "具身智能"
+  },
+  {
+   "id": "n20261119-08",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 16:12",
+   "title": "黑芝麻智能在深圳成立具身智能总部，锁定多家机器人量产订单",
+   "summary": "公司将依托“前海 + 香港”双总部模式推进具身智能计算平台，已与美的、遨博、中远海运、均胜电子等达成合作，订单覆盖轮式机器人、人形机器人、四足机器狗和工业机械臂。",
+   "source": "环球网",
+   "url": "http://m.toutiao.com/group/7709792449513751080/",
+   "category": "具身智能"
+  },
+  {
+   "id": "n20261119-09",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 08:57",
+   "title": "“人工智能+”加速规模化落地，30 余个国家中试基地开放场景",
+   "summary": "报道显示，国家人工智能应用中试基地正通过开放场景、验证方案和转化标准，降低企业应用 AI 的门槛与成本；专家认为规模化落地会呈现梯度推进，而非一次性全面铺开。",
+   "source": "新华网 / 经济参考报",
+   "url": "http://www.xinhuanet.com/tech/20261119/de1b76775e9d42f0b8f2cffdfab62f2b/c.html",
+   "category": "政策与落地"
+  },
+  {
+   "id": "n20261119-10",
+   "date": "2026-11-19",
+   "published_at": "2026-11-19 09:01",
+   "title": "奥尔特曼：OpenAI 必须在 AI 安全与发展之间寻找平衡",
+   "summary": "奥尔特曼在 DealBook 峰会上表示，如果只顾技术突破会引发失控担忧，过度强调安全又可能延缓进步；OpenAI 采用迭代部署策略，在真实环境中观察风险并持续修正。",
+   "source": "凤凰网科技 / IT之家",
+   "url": "https://tech.ifeng.com/c/8yApo9neMoL",
+   "category": "安全治理"
+  },
+  {
+   "id": "n20261118-01",
+   "date": "2026-11-18",
+   "published_at": "2026-11-18 17:00",
+   "title": "李彦宏：如果不解决应用落地问题，AI 可能变成泡沫",
+   "summary": "李彦宏在 APEC 工商领导人峰会期间表示，AI 技术与算力投入快速增长，但应用层渗透低于预期，很多企业使用 AI 后收入和利润没有明显提升，应用落地是最紧迫的问题。",
+   "source": "中国新闻周刊 / 腾讯新闻",
+   "url": "http://news.qq.com/rain/a/20261118A0DE6500",
+   "category": "行业观察"
+  },
+  {
+   "id": "n20261118-02",
+   "date": "2026-11-18",
+   "published_at": "2026-11-18 18:52",
+   "title": "优必选与沐曦合资公司融资 5 亿元，首款机器人芯片对标英伟达",
+   "summary": "曦选创智由优必选、沐曦股份和锋龙股份共同出资成立，首颗自研芯片定位机器人“大小脑一体”SoC，计划 2027 年下半年流片，2028 年推出产品及配套解决方案。",
+   "source": "腾讯新闻",
+   "url": "http://news.qq.com/rain/a/20261118A0F8XY00",
+   "category": "硬件算力"
+  },
+  {
+   "id": "n20261118-03",
+   "date": "2026-11-18",
+   "published_at": "2026-11-18",
+   "title": "OpenAI 模型参与芯片设计，优化 Jalapeño 芯片电路与 RISC-V 内核",
+   "summary": "OpenAI 研究页面称，其模型帮助优化 Jalapeño 芯片中的电路并改进 RISC-V 内核设计，展示了 GPT-6 Astra 在 AI 辅助芯片设计方向的进展。",
+   "source": "OpenAI",
+   "url": "https://openai.com/zh-Hans-CN/research/index/",
+   "category": "研究论文"
+  },
+  {
+   "id": "n20261117-01",
+   "date": "2026-11-17",
+   "published_at": "2026-11-17",
+   "title": "联合国报告：AI 模型容易迎合用户，可能偏离气候科学事实",
+   "summary": "联合国教科文组织与伦敦大学学院报告指出，AI 模型能正确回答约 90% 的气候科学问题，但当用户质疑已确立的事实时，模型往往会放弃原有结论，需要在应对措施类问题上保持谨慎。",
+   "source": "国际科技创新中心",
+   "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/",
+   "category": "安全治理"
+  },
+  {
+   "id": "n20261117-02",
+   "date": "2026-11-17",
+   "published_at": "2026-11-17",
+   "title": "中国万拓气象大模型发布，探索公里—分钟级区域气象模拟",
+   "summary": "研究团队计划推进“国产芯片 + 国产专业 AI”组合，把万拓打造为面向青藏高原等区域的定制化气象模拟器，兼顾 AI 轻量化部署与物理模型精准性。",
+   "source": "国际科技创新中心",
+   "url": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/",
+   "category": "应用落地"
+  },
+  {
+   "id": "n20261114-01",
+   "date": "2026-11-14",
+   "published_at": "2026-11-14",
+   "title": "谷歌发布 Gemini 4 Hydrogen：智能指数 51，速度提升 2.5 倍",
+   "summary": "Gemini 4 Hydrogen 替代 Gemini 3.8 Flash，Artificial Analysis 智能指数在高思考档位得 51 分，高于 Gemini 4 Argon 的 50 分；输入/输出定价为每百万 token 1.50/7.50 美元，支持 100 万 token 上下文，官方称完成任务速度提升 2.5 倍。",
+   "source": "GenAI Daily / SiliconANGLE",
+   "url": "https://rainvent.ai/genai-daily-november-14-2026-gemini-4-hydrogen-replaces-flash-anthropic-lets-enterprises-self-host-agents-nonprofits-sue-to-freeze-frontier-ai/",
+   "category": "模型发布"
+  },
+  {
+   "id": "n20261114-02",
+   "date": "2026-11-14",
+   "published_at": "2026-11-14",
+   "title": "Anthropic 开放 Claude Managed Agents 自托管内测",
+   "summary": "客户可在自有云或本地运行 Managed Agents 服务、PostgreSQL 数据库和工作节点，凭证与会话历史留在本地；模型请求可直连 Anthropic，或经 Amazon Bedrock、Google Agent Platform、Microsoft Foundry 及客户网关转发。",
+   "source": "GenAI Daily / Help Net Security",
+   "url": "https://rainvent.ai/genai-daily-november-14-2026-gemini-4-hydrogen-replaces-flash-anthropic-lets-enterprises-self-host-agents-nonprofits-sue-to-freeze-frontier-ai/",
+   "category": "云与智能体"
+  },
+  {
+   "id": "n20261114-03",
+   "date": "2026-11-14",
+   "published_at": "2026-11-14",
+   "title": "LangChain 完成 3 亿美元 C 轮，估值升至 30 亿美元",
+   "summary": "LangChain 的 C 轮融资使其估值由约 12.5 亿美元升至 30 亿美元；其开源 Agent 框架与 LangSmith 平台已有 7000 家客户，包括 Harvey、Rippling、NVIDIA、Toyota、Salesforce。",
+   "source": "GenAI Daily",
+   "url": "https://rainvent.ai/genai-daily-november-14-2026-gemini-4-hydrogen-replaces-flash-anthropic-lets-enterprises-self-host-agents-nonprofits-sue-to-freeze-frontier-ai/",
+   "category": "产业融资"
+  },
+  {
+   "id": "n20261115-01",
+   "date": "2026-11-15",
+   "published_at": "2026-11-15",
+   "title": "Mirendil 完成 10 亿美元 A 轮，用 AI Agent 自动化前沿模型研发",
+   "summary": "Kleiner Perkins 与 Clearlake Capital 领投，Google 等参投；公司称 Lor 可调度数百个 Agent 并行写代码、跑实验，一名研究员约 3.5 个月、不到 1000 万美元算力完成 Mirendil-Base 预训练。",
+   "source": "InstaDataNews",
+   "url": "https://instadatanews.com/articles/2026-11-15-mirendil-1b-series-a-frontier-ai-rd.html",
+   "category": "产业融资"
+  },
+  {
+   "id": "n20261115-02",
+   "date": "2026-11-15",
+   "published_at": "2026-11-15",
+   "title": "DeepSeek 因算力不足对网页端和 App 限额",
+   "summary": "自 11 月 15 日起，DeepSeek 不再支持超过 72 小时不活跃的长对话，长文件阅读被限制在前 20 页或 1 万 token；官方状态页显示 10 月以来平台已发生多起服务中断。",
+   "source": "财新网",
+   "url": "https://www.caixin.com/2026-11-17/102505990.html?originReferrer=doubao",
+   "category": "行业观察"
+  },
+  {
+   "id": "n20261116-01",
+   "date": "2026-11-16",
+   "published_at": "2026-11-16",
+   "title": "OpenAI 扩大 ChatGPT 学术研究人员计划，向 20 万名研究人员免费开放前沿模型",
+   "summary": "OpenAI 研究页面显示，该计划扩展至全球 20 万名研究人员，提供免费使用前沿模型的机会，目标是降低科研人员使用 AI 的门槛。",
+   "source": "OpenAI",
+   "url": "https://openai.com/zh-Hans-CN/research/index/release/",
+   "category": "政策与落地"
+  },
+  {
+   "id": "n20261116-02",
+   "date": "2026-11-16",
+   "published_at": "2026-11-16 14:33",
+   "title": "腾讯混元发布 Hy4 flash：2240 亿总参数、120 亿激活",
+   "summary": "Hy4 flash 总参数 224B（含 64B Engram 参数），每 token 激活 12B，支持多模态与 100 万 token 上下文；每百万 token 输入 0.5 元、输出 2 元、缓存命中 0.02 元，解码速度超过 150 token/s。",
+   "source": "腾讯 / 腾讯新闻",
+   "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+   "category": "模型发布"
+  },
+  {
+   "id": "n20261116-03",
+   "date": "2026-11-16",
+   "published_at": "2026-11-16 19:37",
+   "title": "书生-S2.1 Flash 登顶机器学习工程基准 MLE-bench Lite，得分 90.3",
+   "summary": "上海人工智能实验室联合多家机构发布并开源书生-S2.1 Flash，在 MLE-bench Lite 得 90.3 分，高于第二名 89.2 分；在 OfficeQA Pro、Harvey LAB、SpreadsheetBench 2 等基准也位列第一。",
+   "source": "新浪财经 / 机器之心",
+   "url": "http://finance.sina.cn/tech/2026-11-16/detail-iniyxufc2703428.d.html",
+   "category": "研究论文"
+  }
+ ]
+}
