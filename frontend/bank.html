@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题库管理 · 云运维面试舱</title>
+<script>
+try {
+  var t = localStorage.getItem('ci_theme_v2');
+  var okThemes = ['light', 'ocean', 'forest', 'rose', 'amber', 'dark'];
+  try {
+    var qt = new URLSearchParams(location.search).get('theme');
+    if (okThemes.indexOf(qt) >= 0) t = qt;
+  } catch (e2) {}
+  document.documentElement.dataset.theme = (okThemes.indexOf(t) >= 0) ? t : 'light';
+} catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232dd4bf'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='14' font-family='Arial' font-weight='700' fill='%2304121a'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=20261123h">
+</head>
+<body data-page="bank" data-view="bank">
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <div class="logo">CO</div>
+      <div><h1>云运维面试舱</h1><p>RuoYi Layered · API Backend</p></div>
+    </a>
+    <nav class="tabs" id="tabs">
+      <a class="tab" href="index.html" data-view="home" >首页</a>
+      <a class="tab" href="news.html" data-view="news" >AI 新闻</a>
+      <a class="tab" href="setup.html" data-view="setup" >模拟面试</a>
+      <a class="tab on" href="bank.html" data-view="bank" data-auth>题库</a>
+      <a class="tab" href="wrong.html" data-view="wrong" data-auth>错题本</a>
+      <a class="tab" href="cheat.html" data-view="cheat" data-auth>速查卡</a>
+      <a class="tab" href="dashboard.html" data-view="dashboard" data-auth>学习看板</a>
+      <a class="tab" href="records.html" data-view="records" data-auth>面试记录</a>
+    </nav>
+    <button class="auth-btn" id="authBtn" type="button">登录 / 注册</button>
+  </div>
+</header>
+
+<main class="main">
+  <div class="wrap">
+<section class="view on" id="view-bank">
+      <div class="sec-title" style="margin-top:0"><h3>题库管理</h3><p id="bankSummary">加载中…</p></div>
+      <div class="bank-cards" id="bankCards"></div>
+      <div class="panel ai-card" id="aiCard">
+        <div class="ai-head">
+          <div class="ai-title">
+            <span class="ai-mark">AI</span>
+            <div><b>AI 出题</b><small>AI 接口统一在账号设置中配置，题库页只负责出题和入库</small></div>
+          </div>
+          <div class="ai-head-right"><span class="ai-status" id="aiGenState">读取中…</span>
+            <button class="btn ghost mini" type="button" onclick="goPage('settings')">去设置</button>
+          </div>
+        </div>
+        <p class="ai-desc">AI 生成的题目只进入当前账号的“AI 题库”，不会写入公共题库，也不会出现在其他账号。需要修改 API 地址、Key 或模型，请点右上角用户名进入账号设置。</p>
+        <div class="ai-gen">
+          <div class="ai-gen-head"><b>生成草稿</b><span>生成后先预览，确认后只写入我的私有题库</span></div>
+          <div class="ai-gen-row">
+            <select id="aiModule"></select>
+            <select id="aiLevel"><option value="1">初级</option><option value="2">中级</option><option value="3">高级</option><option value="0">混合</option></select>
+            <input id="aiCount" type="number" min="1" max="500" step="1" value="3" aria-label="题目数量" title="1-500 题">
+            <button class="btn ghost mini" type="button" id="aiGenBtn" onclick="generateAIQuestions()">生成题目</button>
+          </div>
+          <div class="ai-scale-hint">单次最多 <b>500 题</b>；数量越多耗时越长，免费接口生成 500 题可能需要 30 分钟以上，建议分批生成。</div>
+          <div class="ai-progress" id="aiProgress"></div>
+          <div id="aiDrafts" class="ai-drafts"></div>
+        </div>
+      </div>
+      <div class="panel bank-fold" id="bankFold">
+        <div class="bank-fold-copy">
+          <b>题库列表已折叠</b>
+          <span>公共题库对所有账号只读共享；真实模拟题库、AI 题库、导入题库与我的题库都只属于当前账号，题目、错题本与面试记录互不混用。展开后可检索、编辑、导入导出。</span>
+        </div>
+        <button class="btn primary mini" type="button" onclick="toggleBank()">展开题库</button>
+      </div>
+      <div id="bankWorkspace" hidden>
+        <div class="toolbar">
+          <select id="bankScope" title="选择题库来源">
+            <option value="all">全部题库</option>
+            <option value="official">默认题库</option>
+            <option value="real">真实模拟题库</option>
+            <option value="mine">我的全部题库</option>
+            <option value="ai">AI 题库</option>
+            <option value="imported">导入题库</option>
+          </select>
+          <select id="bankModule"><option value="all">全部模块</option></select>
+          <input type="search" id="bankKeyword" placeholder="搜索题干或题目 id">
+          <button class="btn ghost mini" onclick="loadBank(true)">查询</button>
+          <span class="spacer"></span>
+          <button class="btn plain mini" onclick="exportBank()">导出 JSON</button>
+          <button class="btn plain mini" onclick="document.getElementById('importFile').click()">导入 JSON</button>
+          <input type="file" id="importFile" accept=".json,application/json" style="display:none">
+          <button class="btn primary mini" onclick="openEditor(null)">新增题目</button>
+          <button class="btn plain mini" type="button" onclick="toggleBank(false)">收起</button>
+        </div>
+        <div id="bankList"><div class="loading">加载中…</div></div>
+        <div id="bankPager"></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+<div class="modal" id="modal"><div class="modal-card" id="modalCard"></div></div>
+
+<script src="config.js"></script>
+<script src="app.js?v=20261123h"></script>
+</body>
+</html>
+

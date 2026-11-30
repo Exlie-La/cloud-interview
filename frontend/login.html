@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 / 注册 · 云运维面试舱</title>
+<script>
+try {
+  var t = localStorage.getItem('ci_theme_v2');
+  var okThemes = ['light', 'ocean', 'forest', 'rose', 'amber', 'dark'];
+  try {
+    var qt = new URLSearchParams(location.search).get('theme');
+    if (okThemes.indexOf(qt) >= 0) t = qt;
+  } catch (e2) {}
+  document.documentElement.dataset.theme = (okThemes.indexOf(t) >= 0) ? t : 'light';
+} catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232dd4bf'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='14' font-family='Arial' font-weight='700' fill='%2304121a'%3ECO%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=20261123h">
+</head>
+<body data-page="login" data-view="auth">
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <div class="logo">CO</div>
+      <div><h1>云运维面试舱</h1><p>RuoYi Layered · API Backend</p></div>
+    </a>
+    <nav class="tabs" id="tabs">
+      <a class="tab" href="index.html" data-view="home" >首页</a>
+      <a class="tab" href="news.html" data-view="news" >AI 新闻</a>
+      <a class="tab" href="setup.html" data-view="setup" >模拟面试</a>
+      <a class="tab" href="bank.html" data-view="bank" data-auth>题库</a>
+      <a class="tab" href="wrong.html" data-view="wrong" data-auth>错题本</a>
+      <a class="tab" href="cheat.html" data-view="cheat" data-auth>速查卡</a>
+      <a class="tab" href="dashboard.html" data-view="dashboard" data-auth>学习看板</a>
+      <a class="tab" href="records.html" data-view="records" data-auth>面试记录</a>
+    </nav>
+    <button class="auth-btn" id="authBtn" type="button">登录 / 注册</button>
+  </div>
+</header>
+
+<main class="main">
+  <div class="wrap">
+<section class="view on" id="view-auth">
+      <div class="auth-shell">
+        <div class="panel auth-intro">
+          <div class="eyebrow"><i></i> ACCOUNT · LEARNING SPACE</div>
+          <h2>登录后，<br><em>解锁完整面试舱</em></h2>
+          <p>游客可直接体验首页与标准模拟面试；登录后使用专项练习、题库管理、错题分析、速查卡、学习看板与面试记录。</p>
+          <ul class="auth-features">
+            <li><b>错题洞察</b><span>按模块与题型归因，提取易错知识点</span></li>
+            <li><b>速查详情</b><span>每个方向独立页面，含高频题与参考答案</span></li>
+            <li><b>学习看板</b><span>领域掌握度、薄弱模块与训练建议</span></li>
+            <li><b>面试记录</b><span>历史成绩、模块分布与完整报告回看</span></li>
+          </ul>
+        </div>
+        <div class="panel auth-card">
+          <div class="auth-tabs">
+            <button class="auth-tab on" id="authLoginTab" type="button">登录</button>
+            <button class="auth-tab" id="authRegTab" type="button">注册</button>
+          </div>
+          <h3 id="authTitle">欢迎回来</h3>
+          <p id="authDesc">登录后继续你的学习记录与错题分析。</p>
+          <form id="authForm" autocomplete="on">
+            <label class="auth-field"><span>用户名</span>
+              <input id="authUser" name="username" type="text" maxlength="20" placeholder="2-20 位中文、字母或数字" autocomplete="username" required>
+            </label>
+            <label class="auth-field"><span>密码</span>
+              <input id="authPass" name="password" type="password" maxlength="128" placeholder="至少 6 位" autocomplete="current-password" required>
+            </label>
+            <label class="auth-field" id="authConfirmRow" style="display:none"><span>确认密码</span>
+              <input id="authPass2" name="password2" type="password" maxlength="128" placeholder="再次输入密码" autocomplete="new-password">
+            </label>
+            <div class="auth-msg" id="authMsg" role="alert"></div>
+            <button class="btn primary auth-submit" id="authSubmit" type="submit">登录</button>
+          </form>
+          <div class="auth-guest">
+            <button class="btn ghost mini" id="authGuest" type="button">先以游客身份体验</button>
+            <span>可进入首页、完成一轮标准模拟面试并查看结果；题库、错题本、看板与记录需登录。</span>
+          </div>
+          <p class="auth-note">账号保存在服务端 PostgreSQL，密码使用 PBKDF2 加盐存储；浏览器只保留登录 Cookie。</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+<div class="modal" id="modal"><div class="modal-card" id="modalCard"></div></div>
+
+<script src="config.js"></script>
+<script src="app.js?v=20261123h"></script>
+</body>
+</html>
+
